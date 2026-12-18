@@ -1,0 +1,10 @@
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\bin\Debug\ПИ32_Семенов_NUM4.exe.config
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\bin\Debug\ПИ32_Семенов_NUM4.exe
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\bin\Debug\ПИ32_Семенов_NUM4.pdb
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\obj\Debug\ПИ32_Семенов_NUM4.csproj.AssemblyReference.cache
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\obj\Debug\ПИ32_Семенов_NUM4.Properties.Resources.resources
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\obj\Debug\ПИ32_Семенов_NUM4.csproj.GenerateResource.cache
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\obj\Debug\ПИ32_Семенов_NUM4.csproj.CoreCompileInputs.cache
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\obj\Debug\ПИ32_Семенов_NUM4.exe
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\obj\Debug\ПИ32_Семенов_NUM4.pdb
+C:\vsprojects\levchenko-main\levchenko-main\ПИ32_Семенов_NUM4\obj\Debug\ПИ32_Семенов_NUM4.FormMain.resources
